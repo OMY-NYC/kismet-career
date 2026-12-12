@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kismet Career: Free Career Quiz for When You Hate Your Job</title>
+<meta name="claude:search" content="A free career quiz of about 50 quick taps that shows your work interests, work style, strengths and energy drains, then suggests suited US jobs and fields. It also diagnoses whether the problem is your team, job, company or industry and recommends the smallest move. An optional deep-dive adds skills, income goals, lifestyle and a side-business readiness check, and the report can be copied or emailed. Looks like a trail signpost on a sunflower-yellow field, with one question per screen and a results report.">
+<meta name="description" content="Hate your job but it pays well? Take a free 7-minute career quiz to see whether to change your team, job, company or industry, plus your strengths and jobs that fit. No sign-up.">
+<link rel="canonical" href="https://kismetcareer.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kismet Career">
+<meta property="og:url" content="https://kismetcareer.com/">
+<meta property="og:title" content="Hate your job? Find out what's really wrong, in 7 minutes">
+<meta property="og:description" content="A free career quiz for people stuck in jobs that look good on paper. Team, job, company or industry: find the smallest move that fixes it.">
+<meta property="og:image" content="https://kismetcareer.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hate your job? Find out what's really wrong, in 7 minutes">
+<meta name="twitter:description" content="Free career quiz: your strengths, jobs that fit, and whether to change team, job, company or industry.">
+<meta name="twitter:image" content="https://kismetcareer.com/og-image.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3fbf'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kismet Career", "url": "https://kismetcareer.com/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "description": "A free 7-minute career quiz for people who hate their job or feel stuck in golden handcuffs. Find your strengths, suited jobs, and whether to change your team, job, company or industry.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "I hate my job but it pays well. What should I do?", "acceptedAnswer": {"@type": "Answer", "text": "First figure out what exactly is wrong. Often it is one layer, like a manager or a role, and not your whole career. Fix the smallest thing that removes most of the pain before walking away from the pay. Kismet Career scores your team, job, company and industry and suggests the smallest move that should help."}}, {"@type": "Question", "name": "What are golden handcuffs, and how do I get out of them?", "acceptedAnswer": {"@type": "Answer", "text": "Golden handcuffs are pay, bonuses or stock that make a job you dislike hard to leave. Getting out starts with knowing what income you actually need versus what you want, then testing alternatives cheaply, for example a side project or an internal move, before you give anything up."}}, {"@type": "Question", "name": "Should I switch teams, change jobs, change companies or change industries?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on where your unhappiness comes from. If a new manager would fix it, switch teams. If the daily work is wrong, change roles. If pay, mission or culture is the problem, change companies. If the whole field feels wrong, change industries. The quiz asks would this still bother me somewhere else for each layer."}}, {"@type": "Question", "name": "Is this career test really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The quiz, results, job matches and emailed report are free, with no account. It is built on public research, like Holland's interest types and the Big Five, instead of paid assessments."}}, {"@type": "Question", "name": "How long does the career quiz take?", "acceptedAnswer": {"@type": "Answer", "text": "About 7 minutes for about 50 quick taps, with no typing. An optional deep-dive of about 16 more taps adds your skills, income goals, lifestyle and side-business plans."}}, {"@type": "Question", "name": "Is this a replacement for a career coach?", "acceptedAnswer": {"@type": "Answer", "text": "No. It covers the self-assessment part that coaching usually starts with, for free. It is a self-reflection tool, not professional career counseling."}}, {"@type": "Question", "name": "Can it tell me when to start a side business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The deep-dive checks whether you have an idea, paying interest, time and savings, and tells you whether to start now, test demand first, or build runway."}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm and professional, like a well-made assessment report
+   IDEA the report itself: the landing previews a real result card
+   PICTURE a sample diagnosis card on the landing; on results a RIASEC hexagon and layer meters
+   COLOUR white, near-black ink, deep cobalt accent, soft stone bands, coral only for drains
+   TYPE Inter Tight 700 for titles, Inter for text
+   LAYOUT landing: title over signpost; quiz: one centred card per screen; results: long report in bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14131a);--ink:light-dark(#111318,#f3f0ea);--sun:light-dark(#f5f5f3,#1b1a21);--sunink:light-dark(#111318,#f3f0ea);--cob:light-dark(#1f3fbf,#8fa2ff);--cor:light-dark(#e2492f,#ff8a73);--soft:light-dark(#f4f2ee,#1f1e27);--line:light-dark(#dcd8d0,#34323e);--mut:light-dark(#5d574f,#b5b0a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Inter Tight',Inter,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:var(--cob)}
+.brand{display:flex;justify-content:space-between;align-items:center;padding:16px max(5vw,16px);font-family:'Inter Tight',Inter,sans-serif;border-bottom:1px solid var(--line);background:var(--bg)}
+.brand b::before{content:'';display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--cob);margin-right:8px}
+.brand b{font-size:19px;font-weight:700}.brand span{font-size:14px;font-weight:500;color:var(--mut)}
+.faq details{border-top:1px solid var(--line);padding:14px 0}.faq summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px}.faq details p{margin:10px 0 0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.sun{background:var(--sun);color:var(--sunink)}
+.soft{background:var(--soft)}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{background:var(--cob);color:#fff;border:0;border-radius:10px;padding:14px 26px;font-weight:700;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,.card:focus-visible{outline:3px solid var(--cob);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.herob{background:linear-gradient(180deg,var(--bg),var(--soft))}
+.sample{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 20px 40px -24px rgba(17,19,24,.25)}
+.sample figcaption{font-size:13px;color:var(--mut);margin-bottom:6px}
+.stype{font-family:'Inter Tight',Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;margin-bottom:18px}
+.sdesc{font-weight:600;font-size:14px;margin-bottom:4px}
+.sample .verdict{margin:16px 0 14px;font-size:15px}.sample .verdict b{font-size:16px}
+.sjobs{font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}.sjobs span{display:block;font-weight:600;color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 24px;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+/* quiz */
+#quiz{min-height:100svh;display:flex;flex-direction:column}
+.qtop{display:flex;align-items:center;gap:12px;padding:14px max(5vw,16px)}
+.bar{flex:1;height:10px;background:var(--soft);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--cob);transition:width .25s}
+.qn{font-size:14px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.back{background:none;border:0;font-weight:600;min-height:44px;padding:0 8px}
+.qbody{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:640px;width:100%;margin:0 auto;padding:12px 16px 48px}
+.sec{font-size:14px;font-weight:700;color:var(--cob);margin-bottom:10px}
+.q{font-family:'Inter Tight',Inter,sans-serif;font-weight:700;font-size:clamp(26px,5vw,36px);line-height:1.12;letter-spacing:-.015em;margin:0 0 8px;text-wrap:balance}
+.hint{color:var(--mut);margin-bottom:22px;font-size:15px}
+.opts{display:grid;gap:10px}
+.opts.row{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opts.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opt{background:var(--soft);border:2px solid transparent;border-radius:14px;padding:14px;min-height:56px;font-weight:600;text-align:left}
+.opts.row .opt,.opts.five .opt{text-align:center;padding:12px 6px}
+.five .opt{font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.five .dot{width:calc(14px + var(--s)*5px);height:calc(14px + var(--s)*5px);border-radius:50%;border:2px solid var(--cob)}
+.opt.on{border-color:var(--cob)}
+@media(hover:hover){.opt:hover,.card:not(:disabled):hover{border-color:var(--cob)}}
+.opt.on .dot{background:var(--cob)}
+.scaleends{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.card{background:var(--soft);border:2px solid transparent;border-radius:14px;padding:14px;min-height:64px;font-weight:600;text-align:left;font-size:15px}
+.chip.fbchip{border:2px solid transparent;cursor:pointer;min-height:40px}.chip.fbchip.on{border-color:var(--cor)}
+.card.on{border-color:var(--cob);background:color-mix(in srgb,var(--cob) 14%,var(--soft))}
+.card.drain.on{border-color:var(--cor);background:color-mix(in srgb,var(--cor) 14%,var(--soft))}
+.card:disabled{opacity:.4;cursor:default}
+.pickbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+/* results */
+.type{font-size:clamp(38px,7vw,64px)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--sun);stroke-width:4px;font:600 14px Inter,sans-serif;fill:var(--sunink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{background:var(--soft);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.sun .chip{background:color-mix(in srgb,var(--sunink) 10%,transparent)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:10px 0;border-top:1px solid var(--line)}
+ul.clean li b{display:block}
+.meter{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0}
+.meter .tr{height:18px;background:var(--soft);border-radius:4px;overflow:hidden}
+.meter .tr i{display:block;height:100%;background:var(--ink);opacity:.35}
+.meter.rec .tr i{background:var(--cob);opacity:1}
+.meter span:last-child{font-size:14px;color:var(--mut);white-space:nowrap}
+.verdict{border-left:5px solid var(--cob);padding:6px 0 6px 18px;margin:18px 0}
+.verdict b{font-size:20px;display:block;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.fit{white-space:nowrap;font-weight:700}
+.ik{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:16px;overflow:hidden}
+.ik div{padding:18px;background:var(--soft)}
+.ik b{display:block;margin-bottom:4px}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.paths>div{border-top:4px solid var(--ink);padding-top:12px}
+.paths>div:nth-child(2){border-color:var(--cob)}.paths>div:nth-child(3){border-color:var(--cor)}
+label.g{display:block;font-weight:700;margin:14px 0 4px}
+textarea{width:100%;font:16px/1.5 Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:70px}
+.small{font-size:14px;color:var(--mut)}
+footer{font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--cor);margin-left:6px}
+.tag.ok{color:var(--cob)}
+.deepcta{background:#1f3fbf;color:#fff}
+.deepcta .btn{background:#fff;color:#111318}
+input[type=email]{font:16px Inter,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);min-height:48px;flex:1 1 240px}
+label.chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0 4px;font-size:15px;cursor:pointer}
+label.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--cob)}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:760px){.hero,.rgrid{grid-template-columns:minmax(0,1fr)}.paths{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.ik{grid-template-columns:minmax(0,1fr)}.opts.five .opt{font-size:12px}.meter{grid-template-columns:6em minmax(0,1fr) 4em}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+
+<main id="land">
+<nav class="brand"><b>Kismet Career</b><span>Free career quiz</span></nav>
+<section class="band herob">
+ <div class="wrap hero">
+  <div>
+   <h1>Find out what's really wrong with your job, and what fits you better.</h1>
+   <p style="font-size:18px">A free career check for people whose job looks good on paper but feels wrong. It shows your strengths, your energy drains, jobs that suit you, and whether to change your team, job, company or industry.</p>
+   <div class="facts"><span>About 50 quick taps</span><span>About 7 minutes</span><span>Free, no sign-up</span></div>
+   <div class="cta"><button class="btn" id="start">Start the quiz</button><button class="btn ghost" id="resume" hidden>Resume where I left off</button><button class="btn ghost" id="seeres" hidden>See my last results</button></div>
+  </div>
+  <figure class="sample" aria-label="Example of a results card">
+   <figcaption>Example result</figcaption>
+   <div class="stype">The Analytical Creator</div>
+   <div class="sdesc">Where the problem is</div>
+   <div class="meter"><span>Team</span><span class="tr"><i style="width:28%"></i></span><span>Low</span></div>
+   <div class="meter rec"><span>Job</span><span class="tr"><i style="width:78%"></i></span><span>High</span></div>
+   <div class="meter"><span>Company</span><span class="tr"><i style="width:46%"></i></span><span>Medium</span></div>
+   <div class="meter"><span>Industry</span><span class="tr"><i style="width:31%"></i></span><span>Low</span></div>
+   <div class="verdict"><b>Smallest move: change your role</b>Stay at your company and move into work that uses your strengths.</div>
+   <div class="sjobs"><span>Top matches</span>Product designer · UX researcher · Technical writer</div>
+  </figure>
+ </div>
+</section>
+<section class="band">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+   <div><b>1. Tap through 6 short parts</b>Your situation, what bugs you at work, what you like doing, your work style, what matters to you, and what gives you energy.</div>
+   <div><b>2. See where the problem is</b>We score your team, job, company and industry, then suggest the smallest change that fixes the most.</div>
+   <div><b>3. Get matches and a plan</b>Your type, strengths and drains, suited US jobs and fields, three paths to try, and a side-business plan if you want one.</div>
+  </div>
+  <p class="small" style="margin-top:24px">Your answers stay in your browser unless you choose to email yourself the report. This is a self-reflection tool, not professional career counseling.</p>
+ </div>
+</section>
+<section class="band soft">
+ <div class="wrap faq">
+  <h2>Stuck in a job that looks good on paper?</h2>
+  <p>Kismet Career is for people with a solid title and paycheck who still dread Monday: feeling trapped by golden handcuffs, burned out, or bored, and unsure whether to switch teams, quit, or change careers entirely. Here are the questions we hear most.</p>
+  <details><summary>I hate my job but it pays well. What should I do?</summary><p>First figure out what exactly is wrong. Often it is one layer, like a manager or a role, and not your whole career. Fix the smallest thing that removes most of the pain before walking away from the pay. Kismet Career scores your team, job, company and industry and suggests the smallest move that should help.</p></details>
+  <details><summary>What are golden handcuffs, and how do I get out of them?</summary><p>Golden handcuffs are pay, bonuses or stock that make a job you dislike hard to leave. Getting out starts with knowing what income you actually need versus what you want, then testing alternatives cheaply, for example a side project or an internal move, before you give anything up.</p></details>
+  <details><summary>Should I switch teams, change jobs, change companies or change industries?</summary><p>It depends on where your unhappiness comes from. If a new manager would fix it, switch teams. If the daily work is wrong, change roles. If pay, mission or culture is the problem, change companies. If the whole field feels wrong, change industries. The quiz asks would this still bother me somewhere else for each layer.</p></details>
+  <details><summary>Is this career test really free?</summary><p>Yes. The quiz, results, job matches and emailed report are free, with no account. It is built on public research, like Holland's interest types and the Big Five, instead of paid assessments.</p></details>
+  <details><summary>How long does the career quiz take?</summary><p>About 7 minutes for about 50 quick taps, with no typing. An optional deep-dive of about 16 more taps adds your skills, income goals, lifestyle and side-business plans.</p></details>
+  <details><summary>Is this a replacement for a career coach?</summary><p>No. It covers the self-assessment part that coaching usually starts with, for free. It is a self-reflection tool, not professional career counseling.</p></details>
+  <details><summary>Can it tell me when to start a side business?</summary><p>Yes. The deep-dive checks whether you have an idea, paying interest, time and savings, and tells you whether to start now, test demand first, or build runway.</p></details>
+  <p style="margin-top:20px"><button class="btn" id="start2">Take the free quiz</button></p>
+ </div>
+</section>
+</main>
+
+<section id="quiz" hidden>
+ <div class="qtop"><button class="back" id="back" aria-label="Back">← Back</button><div class="bar"><i id="barfill"></i></div><span class="qn" id="qn"></span></div>
+ <div class="qbody" id="qbody"></div>
+</section>
+
+<main id="res" hidden></main>
+
+<footer class="band soft">
+ <div class="wrap">
+  <p><b>Not professional advice.</b> This quiz is a free self-reflection tool, not a professional assessment, psychological test, or career counseling. Results are suggestions to explore, not guarantees.</p>
+  <p><b>Sources and credits.</b> Job information follows the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 license</a> and modified by us. USDOL/ETA has not approved or endorsed this site. Work-style items are from the <a href="https://ipip.ori.org/">International Personality Item Pool</a> (public domain), lightly reworded to start with "I". Interest, values, strengths and layer questions are our own. Interest types follow John Holland's RIASEC theory; the five work-style traits follow the Big Five model; the results borrow ideas from Ikigai and Designing Your Life (Burnett and Evans), described in our own words.</p>
+  <p class="small">Test version. Free human help in the US: <a href="https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx">find an American Job Center</a>.</p>
+ </div>
+</footer>
+
+<script>
+{
+// Newsletter: paste the action URL from Kit's HTML embed code here (e.g. https://app.kit.com/forms/1234567/subscriptions). Empty = sign-up off.
+const KIT_FORM_URL='https://app.kit.com/forms/10310012/subscriptions';
+const R='RIASEC'.split('');
+const TN={R:'Hands-on',I:'Investigative',A:'Creative',S:'Helping',E:'Persuading',C:'Organizing'};
+const TD={R:'building, fixing and working with real things',I:'figuring things out, research and analysis',A:'making, designing and expressing ideas',S:'teaching, helping and supporting people',E:'leading, persuading and making deals',C:'organizing, checking and keeping things running'};
+const NOUN={R:'Builder',I:'Investigator',A:'Creator',S:'Guide',E:'Catalyst',C:'Steward'};
+const ADJ={R:'Hands-on',I:'Analytical',A:'Imaginative',S:'People-first',E:'Bold',C:'Methodical'};
+const FIELDS={11:'Management',13:'Business and finance',15:'Tech and data',17:'Engineering and architecture',19:'Science and research',21:'Counseling and social services',23:'Law',25:'Education',27:'Arts, design and media',29:'Healthcare',35:'Food and hospitality',41:'Sales',43:'Office and operations',47:'Construction and trades',49:'Repair and maintenance',53:'Transportation'};
+// [O*NET-SOC code, title, interest code, pay band]. Interest codes and pay bands (approx. US median: 1 <$60k, 2 $60-100k, 3 $100-150k, 4 $150k+) are first-pass approximations; swap in O*NET 31.0 Interests and BLS wage data.
+const JOBS=[
+['47-2031.01','Construction carpenters','RCI',1],['49-9071.00','Maintenance and repair workers','RCI',1],['17-2141.00','Mechanical engineers','RIC',2],['17-2051.00','Civil engineers','RIC',2],['47-2111.00','Electricians','RIC',2],['53-2011.00','Airline pilots','RCI',4],['29-2043.00','Paramedics','RSI',1],['11-9013.00','Farmers and ranchers','REC',2],['47-1011.00','Construction supervisors','REC',2],['35-1011.00','Chefs and head cooks','REA',1],['17-2081.00','Environmental engineers','IRC',2],
+['15-1252.00','Software developers','ICR',3],['15-2051.00','Data scientists','ICR',3],['19-1042.00','Medical scientists','IRA',3],['29-1215.00','Family medicine physicians','ISR',4],['19-3033.00','Clinical and counseling psychologists','ISA',2],['15-1212.00','Information security analysts','ICR',3],['19-3011.00','Economists','ICE',3],['15-2031.00','Operations research analysts','ICE',2],['29-1051.00','Pharmacists','ICS',3],['19-2041.00','Environmental scientists','IRC',2],['29-1131.00','Veterinarians','IRS',3],['15-1211.00','Computer systems analysts','ICR',3],['19-3051.00','Urban and regional planners','IEA',2],['29-1071.00','Physician assistants','ISR',3],['13-1161.00','Market research analysts','ICE',2],['13-1111.00','Management consultants and analysts','IEC',2],['15-1244.00','Network and systems administrators','ICR',2],
+['17-1011.00','Architects','AIR',2],['27-1024.00','Graphic designers','AER',1],['27-3043.00','Writers and authors','AIE',2],['27-1011.00','Art directors','AEC',3],['27-1025.00','Interior designers','AER',2],['27-4021.00','Photographers','ARE',1],['27-3041.00','Editors','AEC',2],['15-1255.00','Web and digital interface designers','AIC',2],['27-2012.00','Producers and directors','AES',2],['27-1021.00','Product and industrial designers','ARI',2],['27-3042.00','Technical writers','AIC',2],['17-1012.00','Landscape architects','AIR',2],['29-1129.01','Art therapists','SAI',1],
+['21-1012.00','Career and school counselors','SEA',2],['25-2031.00','High school teachers','SAE',2],['21-1021.00','Social workers','SIA',1],['13-1151.00','Training and development specialists','SEA',2],['21-1014.00','Mental health counselors','SIA',1],['29-1127.00','Speech-language pathologists','SIA',2],['29-1122.00','Occupational therapists','SIR',2],['29-1123.00','Physical therapists','SIR',2],['29-1141.00','Registered nurses','SIC',2],['11-9151.00','Community service managers','SEC',2],['13-1071.00','Human resources specialists','SEC',2],['29-1292.00','Dental hygienists','SRC',2],
+['11-2021.00','Marketing managers','EAC',4],['41-4011.00','Technical sales representatives','ECS',2],['11-1021.00','General and operations managers','ECS',3],['11-3031.00','Financial managers','ECI',4],['23-1011.00','Lawyers','EIS',3],['11-9021.00','Construction managers','ERC',3],['41-9021.00','Real estate brokers','ECS',2],['11-2022.00','Sales managers','ECS',3],['11-3021.00','Computer and information systems managers','ECI',4],['11-3121.00','Human resources managers','ESC',3],['11-1011.00','Chief executives','ECI',4],['11-9111.00','Health services managers','ECS',3],['13-2052.00','Personal financial advisors','ECS',2],['11-2032.00','Public relations managers','EAS',3],['27-3031.00','Public relations specialists','EAS',2],['11-9051.00','Food service managers','ECR',2],['13-1082.00','Project management specialists','ECS',2],['11-9032.00','School principals','ESC',3],
+['13-2011.00','Accountants and auditors','CEI',2],['13-2051.00','Financial and investment analysts','CIE',2],['13-1041.00','Compliance officers','CEI',2],['15-1242.00','Database administrators','CIR',3],['13-2053.00','Insurance underwriters','CEI',2],['23-2011.00','Paralegals','CEI',1],['15-2011.00','Actuaries','CIE',3],['13-2041.00','Credit analysts','CEI',2],['13-1081.00','Logisticians','CEI',2],['15-1253.00','Software quality assurance analysts','CIR',3],['43-6011.00','Executive assistants','CES',2],['13-1023.00','Purchasing agents','CER',2]
+];
+const L5=['Strongly disagree','Disagree','Neutral','Agree','Strongly agree'];
+const LAYERS={team:'Team',job:'Job',company:'Company',industry:'Industry'};
+const VALUES=[['pay','High pay',['company']],['stable','Security and stability',['company','industry']],['free','Freedom in how I work',['job','team']],['recog','Being recognized',['team']],['impact','Work that matters',['industry','company']],['people','Great people around me',['team']],['learn','Always learning',['job']],['balance','Time for life outside work',['team','company']],['create','Room to create',['job']],['lead','Leading and influencing',['job','company']]];
+const STR=[['solve','Untangling a messy problem','Problem Untangler','I'],['finish','Making a plan and seeing it through','Closer','C'],['explain','Explaining complex things simply','Translator','S'],['rally','Getting people excited about an idea','Rallier','E'],['read','Sensing what others are feeling','People Reader','S'],['detail','Spotting errors others miss','Detail Hawk','C'],['ideas','Coming up with fresh ideas','Idea Spark','A'],['make','Building or fixing something real','Maker','R'],['deal','Negotiating a good deal','Dealmaker','E'],['data','Digging into data for answers','Pattern Finder','I'],['order','Bringing order to chaos','Systemizer','C'],['grow','Helping someone grow','Grower','S'],['beauty','Making things look and feel right','Craftsperson','A'],['calm','Staying calm when things go wrong','Steady Hand','R'],['learn','Learning a new skill fast','Quick Study','I']];
+// screens
+const S=[],D=[];let T=S;
+const ch=(id,sec,q,opts,hint,skip)=>T.push({t:'ch',id,sec,q,opts,hint,skip});
+const sc=(id,sec,q,extra)=>T.push(Object.assign({t:'sc',id,sec,q},extra));
+const lk=(id,k,q)=>S.push({t:'lk',id,k,sec:'What you like doing',q,hint:'Would you like doing this? Pay and skill aside.'});
+const ab=(id,sec,q,a,b,extra)=>T.push(Object.assign({t:'ab',id,sec,q,a,b},extra));
+const P1='Your situation';
+ch('field',P1,'What field are you in now?',Object.entries(FIELDS).map(([k,v])=>[k,v]).concat([['0','Something else']]));
+ch('years',P1,'How long have you worked, in total?',[['1','Under 3 years'],['2','3 to 7 years'],['3','8 to 15 years'],['4','Over 15 years']]);
+ch('money',P1,'Could you handle a pay dip for a year?',[['0','No, not at all'],['1','A small one'],['2','A real one'],['3','Yes, money is not the issue']]);
+ab('hope',P1,'Right now, I would rather...',['stay','Make where I am work better'],['go','Start fresh somewhere new']);
+const P2='What bugs you at work';
+const H2='How true is this today?';
+sc('t1',P2,'My manager supports me and my growth.',{L:'team',hint:H2});
+sc('t2',P2,'I like the people I work with every day.',{L:'team',hint:H2});
+sc('j1',P2,'My daily tasks use what I do best.',{L:'job',hint:H2});
+sc('j2',P2,'I am still learning and growing in this role.',{L:'job',hint:H2});
+sc('c1',P2,'I believe in where my company is going.',{L:'company',hint:H2});
+sc('c2',P2,'My pay and path upward here feel fair.',{L:'company',hint:H2});
+sc('i1',P2,'I care about the product or field I work in.',{L:'industry',hint:H2});
+sc('i2',P2,'I can picture myself in this field in ten years.',{L:'industry',hint:H2});
+const H3='Imagine it, then answer.';
+sc('xt',P2,'A new manager and team would fix most of it.',{X:'team',hint:H3});
+sc('xj',P2,'A different role at my company would fix most of it.',{X:'job',hint:H3});
+sc('xc',P2,'My same role at another company would fix most of it.',{X:'company',hint:H3});
+sc('xi',P2,'Any company in my field would feel about the same.',{X:'industry',hint:H3});
+sc('s1',P2,'I feel drained even after a week off.',{X:'self',hint:H2});
+sc('s2',P2,'A long break would fix most of how I feel.',{X:'self',hint:H3});
+const LIKES={R:['Build or repair something with tools','Work outdoors on a physical project','Set up or fix machines and equipment'],I:['Figure out why an experiment went wrong','Study data to find a hidden pattern','Read research on how something works'],A:['Write stories, scripts or articles','Design the look of a product or space','Create music, art or video'],S:['Teach someone a new skill','Help someone through a hard time','Coach a group to work better together'],E:['Pitch an idea and win people over','Lead a project and make the final calls','Start and run your own business'],C:['Keep records and files perfectly organized','Check a report for errors','Build a budget and track spending']};
+for(let n=0;n<3;n++)for(const k of ['R','I','A','S','E','C'])lk('l'+k+n,k,LIKES[k][n]);
+ab('ab1','What you like doing','I would rather...',['C','Fix a broken process'],['E','Pitch a brand new idea'],{ab:true});
+ab('ab2','What you like doing','I would rather...',['R','Build something with my hands'],['S','Explain something to a group'],{ab:true});
+ab('ab3','What you like doing','I would rather...',['I','Analyze the numbers'],['A','Design how it looks'],{ab:true});
+const P4='How you work';
+const BF=[['b1','E',1,'I am the life of the party.'],['b2','E',-1,'In a group, I tend to stay quiet.'],['b3','A',1,'I sympathize with others’ feelings.'],['b4','A',-1,'I am not really interested in others.'],['b5','C',1,'I get chores done right away.'],['b6','C',-1,'I often forget to put things back.'],['b7','N',1,'I get upset easily.'],['b8','N',-1,'I am relaxed most of the time.'],['b9','O',1,'I have a vivid imagination.'],['b10','O',-1,'I am not interested in abstract ideas.']];
+for(const [id,k,d,q] of BF)sc(id,P4,q,{B:k,D:d,hint:'How well does this describe you?'});
+S.push({t:'pk',id:'values',sec:'What matters to you',q:'Pick up to 3 things your work must give you.',n:3,min:1,items:VALUES.map(v=>[v[0],v[1]])});
+S.push({t:'pk',id:'str',sec:'What gives you energy',q:'Pick up to 5 things that give you energy.',hint:'Think of times you lost track of time. Fewer is fine.',n:5,min:1,items:STR.map(s=>[s[0],s[1]])});
+S.push({t:'pk',id:'drain',sec:'What drains you',q:'Pick up to 3 that drain you most.',hint:'Even things you are good at count. Skip if nothing stands out.',n:3,min:0,items:STR.map(s=>[s[0],s[1]]),drain:true});
+
+// deep-dive (second layer)
+T=D;
+const SKILLS=[['people','Managing people',['11'],'ES'],['data','Analyzing data',['15','13','19'],'IC'],['write','Writing clearly',['27','23'],'A'],['sell','Selling and persuading',['41','11'],'E'],['pm','Running projects',['11','13','17'],'EC'],['code','Coding or tech',['15'],'IR'],['design','Visual design',['27'],'A'],['fin','Finance and numbers',['13'],'C'],['teach','Teaching and training',['25','21'],'S'],['client','Client relationships',['41','13'],'ES'],['ops','Operations and process',['11','13','43'],'C'],['research','Research',['19','15'],'I'],['speak','Public speaking',['25','27'],'ES'],['mkt','Marketing',['11','27'],'EA'],['tech','Hands-on technical work',['47','49','17'],'R'],['care','Caring for people',['29','21'],'S']];
+const D1='Your skills and role';
+ch('level',D1,'What is your level now?',[['ic','Individual contributor'],['lead','Team lead or senior expert'],['mgr','Manager of a team'],['dir','Director or above']]);
+D.push({t:'pk',id:'skills',sec:D1,q:'Pick up to 6 skills you are strongest at.',hint:'From your current or past jobs.',n:6,min:1,items:SKILLS.map(k=>[k[0],k[1]])});
+ch('reuse',D1,'Should your next job use these skills?',[['more','Yes, use them even more'],['some','Some of them'],['new','No, I want to build new ones']]);
+const D2='Money and lifestyle';
+ch('need',D2,'What income do you need to cover your life?',[['1','Under $60k a year'],['2','$60k to $100k'],['3','$100k to $150k'],['4','Over $150k']],'Your real costs, not your dream.');
+ch('want',D2,'What income do you want to aim for?',[['1','Under $60k a year'],['2','$60k to $100k'],['3','$100k to $150k'],['4','Over $150k']],'The lifestyle you are working toward.');
+sc('status',D2,'It matters to me that my job impresses people.',{hint:'How true is this?'});
+ch('hours',D2,'How many hours a week do you want to work?',[['1','Under 40'],['2','About 40'],['3','40 to 50'],['4','Whatever it takes']]);
+sc('risk',D2,'I would trade some stability for a bigger upside.',{hint:'How true is this?'});
+ch('goal',D2,'In five years, I most want to be...',[['expert','A recognized expert in my craft'],['lead','Leading people or a team'],['own','Running my own business'],['free','Working less, living more'],['unsure','Not sure yet']]);
+const D3='Side business';
+const noBiz=a=>a.biz==='no';
+ch('biz',D3,'Do you want to start a business?',[['no','No'],['some','Someday, not now'],['side','Yes, on the side of my job'],['full','Yes, full time eventually'],['already','I already started one']]);
+sc('bz1',D3,'I have a specific business idea.',{hint:'How true is this?',skip:noBiz});
+sc('bz2',D3,'Someone has offered to pay for it.',{hint:'How true is this?',skip:noBiz});
+sc('bz3',D3,'I can give it five hours every week.',{hint:'How true is this?',skip:noBiz});
+sc('bz4',D3,'I have six months of living costs saved.',{hint:'How true is this?',skip:noBiz});
+ch('bz5',D3,'Does your job allow side work?',[['yes','Yes'],['no','No'],['unsure','Not sure']],'',noBiz);
+T=S;
+
+const K='cmtb-v1';
+let st={i:0,a:{},list:'S'};
+const Lst=()=>st.list==='D'?D:S;
+const skipd=(s)=>s.skip&&s.skip(st.a);
+const load=()=>{try{return JSON.parse(localStorage.getItem(K))||null}catch(e){return null}};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const show=v=>{for(const x of ['land','quiz','res'])$(x).hidden=x!==v;window.scrollTo(0,0)};
+
+function render(){
+ const LS=Lst();const s=LS[st.i];const a=st.a[s.id];
+ $('barfill').style.width=(st.i/LS.length*100)+'%';
+ $('qn').textContent=(st.list==='D'?'Deep-dive ':'')+(st.i+1)+' of '+LS.length;
+ let h='<div class="sec">'+esc(s.sec)+'</div><h2 class="q">'+esc(s.q)+'</h2>';
+ h+=s.hint?'<div class="hint">'+esc(s.hint)+'</div>':'<div class="hint"></div>';
+ if(s.t==='ch')h+='<div class="opts">'+s.opts.map(([v,l])=>'<button class="opt'+(a===v?' on':'')+'" data-v="'+v+'">'+esc(l)+'</button>').join('')+'</div>';
+ if(s.t==='ab')h+='<div class="opts">'+[s.a,s.b].map(([v,l])=>'<button class="opt'+(a===v?' on':'')+'" data-v="'+v+'">'+esc(l)+'</button>').join('')+'</div>';
+ if(s.t==='lk')h+='<div class="opts row">'+[['2','Like'],['1','Not sure'],['0','Dislike']].map(([v,l])=>'<button class="opt'+(a===v?' on':'')+'" data-v="'+v+'">'+l+'</button>').join('')+'</div>';
+ if(s.t==='sc')h+='<div class="opts five">'+L5.map((l,i)=>'<button class="opt'+(a===String(i+1)?' on':'')+'" data-v="'+(i+1)+'" aria-label="'+l+'"><span class="dot" style="--s:'+Math.abs(i-2)+'"></span>'+(i===0||i===4||i===2?l.replace('Strongly ','Strongly<br>'):l)+'</button>').join('')+'</div>';
+ if(s.t==='pk'){
+  const sel=a||[];const block=s.drain?(st.a.str||[]):[];
+  h+='<div class="cards">'+s.items.map(([v,l])=>'<button class="card'+(s.drain?' drain':'')+(sel.includes(v)?' on':'')+'" data-p="'+v+'"'+(block.includes(v)?' disabled title="You picked this as energizing"':'')+'>'+esc(l)+'</button>').join('')+'</div>';
+  const ok=sel.length>=s.min;
+  h+='<div class="pickbar"><span class="small">'+sel.length+' picked, up to '+s.n+'</span><button class="btn" id="next"'+(ok?'':' disabled style="opacity:.4"')+'>'+(sel.length===0&&ok?'Skip':st.i===LS.length-1?'See my results':'Continue')+'</button></div>';
+ }
+ $('qbody').innerHTML=h;
+ $('back').style.visibility=st.i||st.list==='D'?'visible':'hidden';
+}
+function answer(v){st.a[Lst()[st.i].id]=v;next()}
+function next(){const LS=Lst();let j=st.i+1;while(j<LS.length&&skipd(LS[j]))j++;
+ if(j<LS.length){st.i=j;save();render()}else{if(st.list==='D'){st.deepDone=true;st.list='S';st.i=S.length-1}st.done=true;save();results()}}
+function startDeep(){st.list='D';st.i=0;save();show('quiz');render()}
+$('qbody').addEventListener('click',e=>{
+ const b=e.target.closest('[data-v]');if(b){answer(b.dataset.v);return}
+ const p=e.target.closest('[data-p]');const s=Lst()[st.i];
+ if(p&&!p.disabled){let sel=(st.a[s.id]||[]).slice();const v=p.dataset.p;
+  if(sel.includes(v))sel=sel.filter(x=>x!==v);else if(sel.length<s.n)sel.push(v);
+  st.a[s.id]=sel;save();render();return}
+ if(e.target.id==='next'&&(st.a[s.id]||[]).length>=s.min)next();
+});
+document.addEventListener('keydown',e=>{
+ if($('quiz').hidden)return;const s=Lst()[st.i];const n=parseInt(e.key,10);
+ if(e.key==='Backspace'||e.key==='ArrowLeft'){$('back').click();return}
+ if(!n)return;
+ if(s.t==='sc'&&n<=5)answer(String(n));
+ if(s.t==='lk'&&n<=3)answer(['2','1','0'][n-1]);
+ if(s.t==='ab'&&n<=2)answer([s.a,s.b][n-1][0]);
+ if(s.t==='ch'&&n<=s.opts.length)answer(s.opts[n-1][0]);
+});
+$('back').onclick=()=>{const LS=Lst();if(st.i){let j=st.i-1;while(j>0&&skipd(LS[j]))j--;st.i=j;save();render()}else if(st.list==='D'){st.list='S';st.i=S.length-1;save();results()}};
+$('start').onclick=()=>{st={i:0,a:{},list:'S'};save();show('quiz');render()};
+$('start2').onclick=()=>$('start').click();
+$('resume').onclick=()=>{show('quiz');render()};
+$('seeres').onclick=()=>results();
+
+// scoring
+function pearson(x,y){const n=x.length,mx=x.reduce((a,b)=>a+b)/n,my=y.reduce((a,b)=>a+b)/n;let sxy=0,sx=0,sy=0;for(let i=0;i<n;i++){sxy+=(x[i]-mx)*(y[i]-my);sx+=(x[i]-mx)**2;sy+=(y[i]-my)**2}return sx&&sy?sxy/Math.sqrt(sx*sy):0}
+const jv=code=>R.map(k=>{const p=code.indexOf(k);return p<0?0:[3,2,1][p]});
+function score(){
+ const a=st.a;const ri={};for(const k of R){let t=0;for(let n=0;n<3;n++)t+=+(a['l'+k+n]||1);ri[k]=t}
+ for(const s of S)if(s.ab&&a[s.id])ri[a[s.id]]+=2;
+ const top=R.slice().sort((x,y)=>ri[y]-ri[x]);
+ const uv=R.map(k=>ri[k]);
+ const bf={};for(const [id,k,d] of BF){const v=+(a[id]||3);bf[k]=(bf[k]||0)+(d>0?v:6-v)}
+ const deep=!!st.deepDone,want=+(a.want||0),need=+(a.need||0);
+ const sk=(a.skills||[]).map(id=>SKILLS.find(k=>k[0]===id)).filter(Boolean);
+ const reuseW={more:.15,some:.08,new:0}[a.reuse]||0;
+ const jobs=JOBS.map(([c,t,h,p])=>{const f=c.slice(0,2),r=pearson(uv,jv(h));let sc=r;const notes=[];
+  if(deep){const tr=Math.min(1,sk.filter(k=>k[2].includes(f)||k[3].includes(h[0])).length/3);sc+=reuseW*tr;if(tr>=.67)notes.push('uses your skills');
+   if(need>p){sc-=.35*(need-p);notes.push('below what you need')}else if(want>p){const g=want-p;sc-=(g>1?.25*g:.08)*(1+(+(a.status||3)-3)*.15);notes.push(g>1?'below your income goal':'a stretch for your income goal')}
+   if(a.goal==='lead'&&f==='11')sc+=.08;if(a.goal==='expert'&&f!=='11')sc+=.04;if((a.level==='mgr'||a.level==='dir')&&f==='11')sc+=.05}
+  return {c,t,h,p,f,r,s:sc,notes}}).sort((x,y)=>y.s-x.s);
+ const fr={};for(const j of jobs){(fr[j.f]=fr[j.f]||[]).push(j.s)}
+ const fields=Object.entries(fr).map(([f,rs])=>({f,n:FIELDS[f],r:rs.slice(0,3).reduce((p,q)=>p+q)/Math.min(3,rs.length)})).sort((x,y)=>y.r-x.r);
+ // layer diagnostic (weights are starting guesses)
+ const vals=a.values||[];const lay={};
+ for(const L of Object.keys(LAYERS)){
+  const items=S.filter(s=>s.L===L).map(s=>(5-+(a[s.id]||3))/4);
+  const d=items.reduce((p,q)=>p+q)/items.length;
+  const x=S.find(s=>s.X===L);const c=(+(a[x.id]||3)-1)/4;
+  const w=vals.filter(v=>VALUES.find(z=>z[0]===v)[2].includes(L)).length;
+  lay[L]=Math.min(1,.6*d+.4*c+(d>.4?.06*w:0));
+ }
+ let fieldFit=null;
+ if(a.field&&fr[a.field]){const fj=JOBS.filter(j=>j[0].startsWith(a.field));const fvec=R.map((k,i)=>fj.reduce((p,j)=>p+jv(j[2])[i],0));fieldFit=pearson(uv,fvec);
+  if(fieldFit<.2){lay.job=Math.min(1,lay.job+.1);lay.industry=Math.min(1,lay.industry+.15)}}
+ const self=((+(a.s1||3)-1)/4+(+(a.s2||3)-1)/4)/2;
+ const order=['team','job','company','industry'];const M=Math.max(...order.map(L=>lay[L]));
+ let rec=M<.35?null:order.find(L=>lay[L]>=.85*M);
+ return {ri,top,bf,jobs,fields,lay,self,rec,M,fieldFit,deep,want,need,sk};
+}
+const lvl=(v,lo,hi)=>v<=lo?'low':v>=hi?'high':'mid';
+const BFW={O:{high:['Curious','You enjoy new ideas and change; routine work may bore you fast.'],low:['Practical','You prefer proven methods; constant reinvention can wear you out.']},C:{high:['Disciplined','You plan and follow through; messy, shifting priorities frustrate you.'],low:['Flexible','You adapt well, but long checklists and strict process may drain you.']},E:{high:['Outgoing','You get energy from people; long solo stretches may sap you.'],low:['Focused','You do your best work with quiet time; nonstop meetings cost you a lot.']},A:{high:['Warm','You care about harmony; constant conflict or cutthroat culture hurts.'],low:['Candid','You say hard truths easily; very consensus-driven teams may slow you.']},N:{high:['Sensitive','You feel pressure strongly; high-chaos, high-stakes settings cost you more than most.'],low:['Calm','You stay steady under pressure, which suits demanding roles.']}};
+const BFN={O:'Openness',C:'Conscientiousness',E:'Extraversion',A:'Agreeableness',N:'Emotional sensitivity'};
+const MOVES={team:['Change your team','Look for an internal transfer or a new manager. Low risk: you keep your pay, tenure and network.',['Have coffee with two people on teams you admire and ask what their manager is like.','Ask your manager or HR how internal transfers work, without committing.']],job:['Change your role','Stay at your company but move into work that uses your strengths and interests. Medium risk.',['Volunteer for one project that uses your top strength.','Shadow someone in a role you are curious about for an hour.']],company:['Change your company','Do similar work somewhere with better pay, culture or mission. Medium risk.',['Talk to two people doing your job at companies you respect.','Apply to one role just to learn your market value.']],industry:['Change your field','Move into a new industry, often through a bridge role that uses skills you already have. Higher risk, bigger payoff.',['Take a short online course or weekend project in the new field.','Ask someone in that field what a first bridge role could be.']]};
+
+const PAY=['','under $60k','$60k to $100k','$100k to $150k','over $150k'];
+const PAYS=['','$','$$','$$$','$$$$'];
+const BIZ={R:'a hands-on service or physical product',I:'consulting, research or a data tool',A:'a creative studio, content or design products',S:'coaching, tutoring or a paid community',E:'a sales-led service or small agency',C:'bookkeeping, operations help, or templates and systems'};
+function bizPlan(a,r,strs){
+ const v=k=>+(a[k]||3);let t,steps;
+ if(a.biz==='already'){if(v('bz2')>=4){t='Grow what is already working';steps=['Find what your best customers have in common and get two more like them.','Raise your price on the next new customer and see what happens.']}else{t='Get your first paying customer';steps=['Ask three people who fit your ideal customer to pay a small amount now.','Cut the offer down to the one thing they would pay for first.']}}
+ else if(a.biz==='some'&&v('bz1')<=2){t='Collect ideas, no pressure';steps=['Keep a running note of problems people around you complain about.','Once a month, ask one person what they would pay to fix one of them.']}
+ else if(v('bz1')<=2){t='Find the idea first';steps=['List 10 problems people in your circle complain about and would pay to fix.','Talk to 5 of them this month and ask how they solve it today.']}
+ else if(v('bz2')<=2){t='Test demand before you build';steps=['Describe the offer on one page and show it to 10 likely buyers.','Get 3 people to pre-pay or commit before you spend more than $100.']}
+ else if(v('bz3')<=2){t='Free up time, then start';steps=['You have an idea and real interest. Time is what is missing.','Block the same 5 hours every week for 4 weeks and protect them like a meeting.']}
+ else{t='Start now, small';steps=['You have an idea, demand and time. Launch a tiny paid version within 30 days.','Track hours and income weekly so you know when it is real.']}
+ let when='Start the side version as soon as you can test it for under $100 and about 5 hours a week. For most people that is now, not after the next promotion. ';
+ when+='Going full time is a separate decision: wait until side income covers what you need'+(a.need?' ('+PAY[a.need]+')':'')+' for 3 to 6 months'+(v('bz4')<=2?', and build your savings first, since yours are thin right now.':', and you still have 6 months of costs saved.');
+ const warn=a.bz5==='yes'?'':'Check your employment contract and conflict-of-interest policy before you start, and keep it off company time and equipment.';
+ const fitIdea='Ideas that fit you: '+BIZ[r.top[0]]+', or '+BIZ[r.top[1]]+(r.sk.length?', using your '+r.sk.slice(0,2).map(k=>k[1].toLowerCase()).join(' and ')+' skills':'')+'.';
+ return {t,steps,when,warn,fitIdea};
+}
+function results(){
+ const r=score();const a=st.a;const [t1,t2]=r.top;
+ const label='The '+ADJ[t2]+' '+NOUN[t1];
+ const trait=Object.keys(BFW).map(k=>({k,v:r.bf[k],l:lvl(r.bf[k],4,8)})).filter(x=>x.l!=='mid');
+ const strs=(a.str||[]).map(id=>STR.find(s=>s[0]===id));
+ const drs=(a.drain||[]).map(id=>STR.find(s=>s[0]===id));
+ const low=r.top[5];
+ const vals=(a.values||[]).map(v=>VALUES.find(z=>z[0]===v)[1]);
+ const fit=v=>v>=.75?'Strong fit':v>=.45?'Good fit':'Some fit';
+ const topJobs=r.jobs.slice(0,10);
+ const cur=a.field;const adj=r.jobs.find(j=>j.f===cur)||r.jobs[1];const bold=r.jobs.find(j=>j.f!==cur&&j!==r.jobs[0])||r.jobs[2];
+ const rec=r.rec;const restFirst=r.self>=.65&&r.self>=r.M;
+ const close=r.ri[r.top[1]]-r.ri[r.top[2]]<=1;
+ let h='<section class="band sun"><div class="wrap rgrid"><div><p style="font-weight:700;margin-bottom:6px">Your career type</p><h1 class="type">'+label+'</h1>';
+ h+='<p style="font-size:18px">You light up when you are '+TD[t1]+', with a strong side of '+TD[t2]+'. '+(trait[0]?'At work you come across as '+trait.slice(0,2).map(t=>BFW[t.k][t.l][0].toLowerCase()).join(' and ')+'. ':'')+'Work that mixes both of your top areas is where you are most likely to feel like yourself.</p>';
+ h+='<div class="chips">'+r.top.slice(0,3).map((k,i)=>'<span class="chip">'+(i+1)+'. '+TN[k]+'</span>').join('')+'</div>';
+ if(close)h+='<p class="small" style="color:inherit">Your second and third interest areas are close, so treat the order as a hint.</p>';
+ h+='</div><div class="fig" id="hexfig" role="img" aria-label="Interest hexagon"><svg id="hex"></svg></div></div></section>';
+ if(!r.deep)h+='<section class="band deepcta"><div class="wrap"><h2>Make it personal</h2><p>Take the deep-dive: about 16 more taps, 3 minutes. It adds your current skills, income needs and goals, lifestyle and side-business plans, then re-ranks your job matches. Your answers so far are kept.</p><button class="btn" id="deep">'+(st.list==='D'?'Continue the deep-dive':'Start the deep-dive')+'</button></div></section>';
+ // strengths and weaknesses
+ h+='<section class="band"><div class="wrap"><h2>Strengths to lean on, drains to manage</h2><div class="cols"><div><h3>Your strengths</h3><ul class="clean">'+strs.map(s=>'<li><b>'+s[2]+'</b>'+s[1]+'</li>').join('')+trait.filter(t=>['high','low'].includes(t.l)&&!(t.k==='N'&&t.l==='high')).slice(0,2).map(t=>'<li><b>'+BFW[t.k][t.l][0]+' work style</b>'+BFW[t.k][t.l][1].split(';')[0].replace(/\.$/,'')+'.</li>').join('')+'</ul></div>';
+ h+='<div><h3>Your energy drains</h3><ul class="clean">'+drs.map(s=>'<li><b>'+s[1]+'</b>A job heavy on this will tire you, even if you are good at it.</li>').join('')+'<li><b>'+TN[low]+' work</b>Your lowest interest area: '+TD[low]+'. Keep it a small part of any job.</li>'+trait.filter(t=>t.k==='N'&&t.l==='high'||(t.k!=='N'&&t.l)).slice(0,2).map(t=>'<li><b>Watch out for</b>'+BFW[t.k][t.l][1].split('; ')[1]+'</li>').join('')+'</ul></div></div>';
+ h+='<p class="small" style="margin-top:14px">Work style is based on 2 questions per trait, so read it as a hint: '+Object.keys(BFN).map(k=>BFN[k]+' '+lvl(r.bf[k],4,8)).join(', ')+'.</p></div></section>';
+ // diagnosis
+ h+='<section class="band soft"><div class="wrap rgrid"><div><h2>Where the problem is</h2>';
+ h+=['team','job','company','industry'].map(L=>'<div class="meter'+(L===rec?' rec':'')+'"><span>'+LAYERS[L]+'</span><span class="tr"><i style="width:'+Math.round(r.lay[L]*100)+'%"></i></span><span>'+(r.lay[L]>=.6?'High':r.lay[L]>=.35?'Medium':'Low')+'</span></div>').join('');
+ h+='<div class="meter"><span>You (burnout)</span><span class="tr"><i style="width:'+Math.round(r.self*100)+'%;background:var(--cor);opacity:1"></i></span><span>'+(r.self>=.6?'High':r.self>=.35?'Medium':'Low')+'</span></div>';
+ h+='<p class="small">Bars combine how unhappy you are with each layer and whether a change there would fix it, weighted by what you said matters. The weights are a first guess we are still testing.</p></div><div>';
+ if(restFirst)h+='<div class="verdict" style="border-color:var(--cor)"><b>Rest first, then decide</b>Your answers point to exhaustion more than to any one part of your job. A move made while burned out often follows you. Take real time off or get support first, then retake this quiz.</div>';
+ if(rec){const m=MOVES[rec];h+='<div class="verdict"><b>'+(restFirst?'After that: ':'Smallest move that should help: ')+m[0].toLowerCase()+'</b>'+m[1]+'</div><p>We picked the lowest-risk layer that covers most of your unhappiness. '+(rec!=='industry'&&r.lay.industry>=.6?'Your field also scores high, so keep a bigger change on the table if this does not help.':'')+'</p>'}
+ else if(!restFirst)h+='<div class="verdict"><b>No big move needed yet</b>None of the four layers scores high. Small changes to your current job, like new projects or clearer boundaries, may be enough.</div>';
+ if(r.fieldFit!==null&&r.fieldFit<.2)h+='<p><b>Fit check:</b> your interests do not match the usual profile of '+esc(FIELDS[cur])+'. A nicer manager alone may not fix this.</p>';
+ h+='</div></div></section>';
+ // jobs
+ h+='<section class="band"><div class="wrap"><h2>Jobs that suit your interests</h2><p>'+(r.deep?'Matched on your interests, then re-ranked by your skills, income goal and five-year goal.':'Matched on your interest profile against '+JOBS.length+' common US occupations.')+' Tap a job to see pay, outlook and daily tasks on O*NET OnLine.</p>';
+ h+='<div class="scroll"><table class="stack"><thead><tr><th>Occupation</th><th>Field</th><th>Interest code</th><th>Typical pay</th><th>Match</th></tr></thead><tbody>'+topJobs.map(j=>'<tr><td><a href="https://www.onetonline.org/link/summary/'+j.c+'">'+esc(j.t)+'</a>'+(j.f===cur?'<span class="tag ok">your field</span>':'')+j.notes.map(n=>'<span class="tag'+(n==='uses your skills'?' ok':'')+'">'+n+'</span>').join('')+'</td><td>'+FIELDS[j.f]+'</td><td>'+j.h.split('').map(k=>TN[k]).join(', ')+'</td><td class="fit" title="'+PAY[j.p]+'">'+PAYS[j.p]+' <span class="small">'+PAY[j.p]+'</span></td><td class="fit">'+fit(j.s)+'</td></tr>').join('')+'</tbody></table></div>';
+ h+='<h3 style="margin-top:28px">Fields to explore</h3><div class="chips">'+r.fields.slice(0,5).map(f=>'<span class="chip">'+f.n+(f.f===cur?' (yours)':'')+'</span>').join('')+'</div>';
+ h+='<p class="small">Pay is the approximate US median for the job; top earners make much more. Test version: the job list is a starter set with interest codes and pay we approximated. The full version will use all of O*NET’s 900+ occupations and also filter by your values and pay needs.</p></div></section>';
+ if(r.deep){
+  const gm={expert:'a recognized expert',lead:'leading people',own:'running your own business',free:'working less and living more',unsure:'still figuring it out'};
+  let ml='';
+  if(r.want>r.need)ml='You need about '+PAY[r.need]+' to live, but you are aiming for '+PAY[r.want]+'. That gap is normal and worth taking seriously: we ranked jobs by your aim and flagged the ones whose typical pay falls below it, instead of hiding them, since pay can grow with seniority or a side business.';
+  else ml='Your income aim ('+PAY[r.want]+') is close to what you need ('+PAY[r.need]+'), so we flagged jobs that typically pay less than that.';
+  const hrs=+a.hours;let hl='';
+  if(hrs<=2&&r.want>=4)hl='Most jobs paying over $150k ask for more than 40 hours, at least early on. A steadier job plus a side business is one way to get both.';
+  else if(hrs===4)hl='You are willing to go all in. Make sure the hours buy something on your list, not just someone else\u2019s.';
+  h+='<section class="band"><div class="wrap"><h2>Money, lifestyle and goals</h2><div class="cols"><div><h3>Income</h3><p>'+ml+'</p></div><div><h3>Lifestyle</h3><p>'+(hl||'Your hours preference fits most of your matches.')+' '+(+a.risk>=4?'You are open to risk for upside, which suits bolder paths.':+a.risk<=2?'You value stability, so favor the first two paths below.':'')+'</p></div><div><h3>Five-year goal</h3><p>You want to be '+gm[a.goal||'unsure']+'. '+(a.goal==='lead'?'We gave management roles a small boost.':a.goal==='own'?'See the side-business plan below.':a.goal==='expert'?'We gave specialist roles a small boost.':'')+'</p></div></div></div></section>';
+  if(a.biz&&a.biz!=='no'||a.goal==='own'){const bp=bizPlan(a,r,strs);
+   h+='<section class="band soft"><div class="wrap rgrid"><div><h2>Your side business: when to start</h2><div class="verdict"><b>'+bp.t+'</b>'+bp.when+'</div><p>'+bp.fitIdea+'</p></div><div><h3>Next two steps</h3><ul class="clean">'+bp.steps.map(x=>'<li>'+x+'</li>').join('')+(bp.warn?'<li><b>Before you start</b>'+bp.warn+'</li>':'')+'</ul></div></div></section>';}
+ }
+ // ikigai
+ h+='<section class="band soft"><div class="wrap"><h2>Your sweet spot</h2><p>Look for work where these four overlap.</p><div class="ik"><div><b>What you love</b>'+TD[t1]+'; '+TD[t2]+'</div><div><b>What you are good at</b>'+strs.map(s=>s[2]).join(', ')+'</div><div><b>What you can be paid for</b>'+topJobs.slice(0,3).map(j=>esc(j.t)).join(', ')+'</div><div><b>What matters to you</b>'+vals.join(', ')+'</div></div></div></section>';
+ // odyssey
+ const stay=rec?MOVES[rec]:MOVES.job;
+ h+='<section class="band"><div class="wrap"><h2>Three paths to try</h2><p>Sketch all three before choosing. Each comes with two cheap experiments you can run this month.</p><div class="paths">';
+ h+='<div><h3>Stay and adjust</h3><p>'+stay[0]+'. '+stay[1].split('.')[0]+'.</p><ul>'+stay[2].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+ h+='<div><h3>Adjacent move</h3><p>Try <b>'+esc(adj.t)+'</b>'+(adj.f===cur?', which stays in your field and keeps more of your experience.':', a close match you could reach with a bridge role.')+'</p><ul><li>Find two people with this title and ask for 20 minutes each.</li><li>Rewrite your resume summary for this role and see how it reads.</li></ul></div>';
+ h+='<div><h3>Bold change</h3><p>Try <b>'+esc(bold.t)+'</b> in '+FIELDS[bold.f]+'.</p><ul><li>Spend one weekend on a small project like the real work.</li><li>Look up what training it takes and what it would cost.</li></ul></div>';
+ h+='</div>'+(+a.money===0?'<p class="small" style="margin-top:16px">You said a pay dip is not possible now, so favor the first two paths, or build the bold one on the side.</p>':'')+'</div></section>';
+ // keep report
+ h+='<section class="band soft"><div class="wrap" style="max-width:720px">';
+ h+='<h2>Keep your report</h2><label class="g" for="em">Email it to yourself</label><div class="cta"><input id="em" type="email" placeholder="you@example.com" autocomplete="email"><button class="btn" id="send">Email me my report</button></div><label class="chk"><input type="checkbox" id="news"'+(st.a.news===false?'':' checked')+'> Also send me a weekly newsletter of interesting jobs that fit my type. Unsubscribe anytime.</label>';
+ h+='<p class="small" id="sendnote">We email your report from Kismet Career. We only use your address for that and, if the box is checked, the weekly newsletter.</p><p class="small" id="fallback" hidden>We could not send it just now. <a id="mail" href="#">Open it in your own email app</a> instead, or copy it below.</p>';
+ h+='<div class="cta" style="margin-top:12px"><button class="btn ghost" id="copy">Copy full report</button>'+(r.deep?'<button class="btn ghost" id="deep2">Redo the deep-dive</button>':'')+'<button class="btn ghost" id="again">Retake the quiz</button><span class="small" id="copied" role="status"></span></div>';
+ h+='</div></section>';
+ // feedback
+ const OFF=['Career type','Strengths and drains','Where the problem is','Job matches','Side business plan','Questions were unclear','Too long'];
+ h+='<section class="band"><div class="wrap" style="max-width:720px"><h2>How did we do?</h2><p>This site is new and free. Your feedback shapes what we build next.</p>';
+ h+='<p style="font-weight:700;margin-bottom:8px">How well do these results describe you?</p><div class="opts five" id="fbr">'+['Not at all','Slightly','Somewhat','Mostly','Spot on'].map((l,i)=>'<button class="opt" data-r="'+(i+1)+'">'+l+'</button>').join('')+'</div>';
+ h+='<p style="font-weight:700;margin:18px 0 8px">Anything feel off? Tap all that apply.</p><div class="chips" id="fbo">'+OFF.map(o=>'<button class="chip fbchip" data-o="'+o+'">'+o+'</button>').join('')+'</div>';
+ h+='<label class="g" for="fbt">Anything else? (optional)</label><textarea id="fbt" maxlength="1500" placeholder="What surprised you, what was missing, what you would change"></textarea>';
+ h+='<div class="cta" style="margin-top:12px"><button class="btn" id="fbsend">Send feedback</button><span class="small" id="fbmsg" role="status"></span></div><p class="small">Feedback is anonymous. Do not include your email unless you want a reply.</p></div></section>';
+ $('res').innerHTML=h;show('res');
+ const fb={r:0,o:[]};
+ $('fbr').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;fb.r=+b.dataset.r;for(const x of $('fbr').children)x.classList.toggle('on',x===b)};
+ $('fbo').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const o=b.dataset.o;fb.o=fb.o.includes(o)?fb.o.filter(x=>x!==o):fb.o.concat(o);b.classList.toggle('on')};
+ $('fbsend').onclick=async()=>{const t=$('fbt').value.trim();if(!fb.r&&!fb.o.length&&!t){$('fbmsg').textContent='Tap a rating or write a note first.';return}
+  const btn=$('fbsend');btn.disabled=true;let ok=false;
+  try{const rq=await fetch('/api/feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({rating:fb.r,off:fb.o,text:t,type:label,rec:rec||'none',deep:!!r.deep})});ok=rq.ok}catch(e){}
+  if(ok){$('fbmsg').textContent='Thank you. We read every note.';btn.textContent='Sent'}else{btn.disabled=false;$('fbmsg').textContent='Could not send right now. Please try again later.'}};
+ $('again').onclick=()=>{st={i:0,a:{},list:'S'};save();show('quiz');render()};
+ const report=full=>{const L=[];L.push('My Kismet Career report','','Career type: '+label,'Top interests: '+r.top.slice(0,3).map(k=>TN[k]).join(', '),'Strengths: '+strs.map(s=>s[2]+' ('+s[1].toLowerCase()+')').join(', '),'Energy drains: '+(drs.length?drs.map(s=>s[1]).join(', '):'none picked')+'; least-liked work: '+TN[low].toLowerCase(),'Must-haves: '+vals.join(', '),'');
+  L.push('Where the problem is: '+['team','job','company','industry'].map(k=>LAYERS[k]+' '+(r.lay[k]>=.6?'high':r.lay[k]>=.35?'medium':'low')).join(', ')+', burnout '+(r.self>=.6?'high':r.self>=.35?'medium':'low'));
+  L.push('Recommended move: '+(restFirst?'rest first, then ':'')+(rec?MOVES[rec][0].toLowerCase()+'. '+MOVES[rec][1]:'no big move needed yet'),'');
+  L.push('Top job matches:');topJobs.slice(0,full?10:5).forEach((j,i)=>L.push((i+1)+'. '+j.t+' ('+FIELDS[j.f]+', typical pay '+PAY[j.p]+')'+(j.notes.length?' - '+j.notes.join(', '):'')+(full?' https://www.onetonline.org/link/summary/'+j.c:'')));
+  L.push('Fields to explore: '+r.fields.slice(0,5).map(f=>f.n).join(', '),'');
+  L.push('Three paths: stay and adjust ('+stay[0].toLowerCase()+'); adjacent move ('+adj.t+'); bold change ('+bold.t+')');
+  if(r.deep&&(a.biz&&a.biz!=='no'||a.goal==='own')){const bp=bizPlan(a,r,strs);L.push('','Side business: '+bp.t+'. '+bp.when,bp.fitIdea)}
+  L.push('','Not professional advice. Job data follows O*NET 31.0 (USDOL/ETA, CC BY 4.0).');return L.join('\n')};
+ const setMail=()=>{$('mail').href='mailto:'+encodeURI($('em').value.trim())+'?subject='+encodeURIComponent('My career report: '+label)+'&body='+encodeURIComponent(report(false))};
+ $('news').onchange=e=>{st.a.news=e.target.checked;save()};
+ const kitDirect=em=>{if(!KIT_FORM_URL||!$('news').checked||st.a.subscribed===em)return;const fd=new FormData();fd.append('email_address',em);try{fetch(KIT_FORM_URL,{method:'POST',body:fd,mode:'no-cors'}).then(()=>{st.a.subscribed=em;save()},()=>{})}catch(e){}};
+ $('send').onclick=async()=>{const em=$('em').value.trim();const msg=$('copied');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){msg.textContent='Please enter a valid email address.';$('em').focus();return}
+  const b=$('send');b.disabled=true;b.textContent='Sending...';msg.textContent='';
+  let ok=false,res={};
+  try{const rq=await fetch('/api/report',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,report:report(true),type:label,subscribe:$('news').checked})});res=await rq.json().catch(()=>({}));ok=rq.ok&&res.ok}catch(e){}
+  b.disabled=false;b.textContent='Email me my report';
+  if(ok){if(res.subscribed){st.a.subscribed=em;save()}msg.textContent='Sent. Check your inbox (and spam folder) for an email from Kismet Career.'+($('news').checked?' You are also on the weekly newsletter, and can unsubscribe from any issue.':'');$('fallback').hidden=true}
+  else{kitDirect(em);setMail();$('fallback').hidden=false;msg.textContent=''}};
+ $('copy').onclick=()=>{navigator.clipboard.writeText(report(true)).then(()=>$('copied').textContent='Copied. Paste it anywhere.',()=>$('copied').textContent='Copy was blocked by the browser.')};
+ if($('deep'))$('deep').onclick=startDeep;if($('deep2'))$('deep2').onclick=startDeep;
+ const svg=$('hex');
+ const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const cx=W/2,cy=H/2,rad=Math.min(W,H)/2-48;const mx=8;
+  const pt=(i,f)=>{const an=-Math.PI/2+i*Math.PI/3;return [cx+Math.cos(an)*rad*f,cy+Math.sin(an)*rad*f]};
+  let s='';for(const f of [.33,.66,1])s+='<polygon points="'+R.map((k,i)=>pt(i,f).join(',')).join(' ')+'" fill="none" stroke="currentColor" stroke-opacity=".2"/>';
+  s+='<polygon points="'+R.map((k,i)=>pt(i,Math.max(.06,r.ri[k]/mx)).join(',')).join(' ')+'" fill="var(--cob)" fill-opacity=".85" stroke="var(--cob)" stroke-width="2"/>';
+  R.forEach((k,i)=>{const [x,y]=pt(i,1.17);s+='<text x="'+x+'" y="'+(y+5)+'" text-anchor="middle">'+(W<380?k:TN[k])+'</text>'});
+  svg.innerHTML=s};
+ const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+const prev=load();
+if(prev&&prev.a){st=prev;st.list=st.list||'S';if(prev.done)$('seeres').hidden=false;else if(Object.keys(prev.a).length)$('resume').hidden=false}
+}
+</script>
+</body>
+</html>
